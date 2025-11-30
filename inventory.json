@@ -1,0 +1,5 @@
+[
+  {"id": 1, "name": "USB-C Cable", "sku": "CBL-001", "category_id": 1, "price": 199.0, "stock": 50, "metadata": {"color": "black"}},
+  {"id": 2, "name": "Mechanical Keyboard", "sku": "KB-101", "category_id": 1, "price": 3499.0, "stock": 10, "metadata": {"layout": "87-key"}},
+  {"id": 3, "name": "Learning Python", "sku": "BK-200", "category_id": 2, "price": 799.0, "stock": 25, "metadata": {"author": "Mark Lutz"}}
+]

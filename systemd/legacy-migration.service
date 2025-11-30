@@ -1,0 +1,19 @@
+# systemd/legacy-migration.service
+[Unit]
+Description=Legacy Migration Inventory FastAPI
+After=network.target
+
+[Service]
+User=ubuntu               # CHANGE to the system user that will run the service (e.g., your user)
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/legacy-migration   # <-- Change to repo root path
+Environment="PATH=/home/ubuntu/legacy-migration/.venv/bin"
+ExecStart=/home/ubuntu/legacy-migration/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000
+Restart=always
+RestartSec=5
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=legacy-migration
+
+[Install]
+WantedBy=multi-user.target
